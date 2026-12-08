@@ -73,6 +73,7 @@ Panel symuluje sieć, ale prawdziwy test też jest ważny:
 ## Do oddania
 
 - [ ] Zrzut ekranu panelu z komunikatem „Aplikacja jest offline-first!”
+![alt text](image.png) i link do strony - https://ptasi-dziennik-lczo.onrender.com/
 - [ ] Pliki `sw.js` i `js/app.js`
 - [ ] Odpowiedzi (2–3 zdania każda): dlaczego dla API wybrałeś network first, a dla obrazków cache first?
-  Co by się stało bez stałego `id` obserwacji?
+  Co by się stało bez stałego `id` obserwacji? - odpowiedziałam w zadaniu z pytaniami
